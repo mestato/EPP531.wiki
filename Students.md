@@ -13,12 +13,11 @@ O'Banion, Bridget
 Pound, Helena L.
 Schuler, Caleb G.
 Tams, Robert N.
-
 Velez, Jessica M.
-* Department:  Bredesen Center for Interdisciplinary Studies
-* Research Interests:  Phylogenetic analysis of wild isolates of _Cenococcum geophilum_, plant-fungal interactions in the presence of heavy metals
-
 Sarah Boggess
 Chris Wyman
+*Department: Entomology & Plant Pathology 
+*Research: Population genetics of _Erysiphe pulchra_, the causal agent of dogwood powdery mildew
+
 Sam Collins
 Chunlei Su
