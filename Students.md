@@ -17,7 +17,14 @@ Mcdowell, Briana M.
 O'Banion, Bridget
 Pound, Helena L.
 Schuler, Caleb G.
-Tams, Robert N.
+
+Tams, Robert N. (Bob)
+
+* Department: Microbiology
+* Research Interests: Phospholipid biosynthesis, fungal virulence research (C. albicans), gene editing techniques.
+* 5th year graduate student, got a B.S. here at UT also.
+* Currently making a web page, which is pretty cool.
+
 Velez, Jessica M.
 Sarah Boggess
 
