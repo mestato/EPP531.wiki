@@ -32,7 +32,7 @@ Optional additional presenter?
 
 ### October 11
 
-Bob Tams
+*Bob Tams
 
 ### October 18
 
