@@ -37,6 +37,7 @@ Optional additional presenter?
 ### October 25 
 
 ### November 1
+* Jessica Velez
 
 ### November 8
 
