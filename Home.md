@@ -32,6 +32,8 @@ Optional additional presenter?
 
 ### October 11
 
+Bob Tams
+
 ### October 18
 
 ### October 25 
