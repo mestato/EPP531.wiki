@@ -15,9 +15,10 @@ Schuler, Caleb G.
 Tams, Robert N.
 Velez, Jessica M.
 Sarah Boggess
+
 Chris Wyman
-*Department: Entomology & Plant Pathology 
-*Research: Population genetics of _Erysiphe pulchra_, the causal agent of dogwood powdery mildew
+* Department: Entomology & Plant Pathology 
+* Research: Population genetics of _Erysiphe pulchra_, the causal agent of dogwood powdery mildew
 
 Sam Collins
 Chunlei Su
