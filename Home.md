@@ -6,7 +6,6 @@ Welcome to the EPP531 wiki!
 To Dos:
 * Change class time?
 * Review syllabus
-* Get everyone on github
 * Assign everyone to a time slot
 * How to present slides
 
