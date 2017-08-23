@@ -6,10 +6,10 @@ Welcome to the EPP531 wiki!
 To Dos:
 * Change class time?
 * Review syllabus
+* Get everyone on GitHub
+* How to use the GitHub wiki
 * Assign everyone to a time slot
-* How to present slides
-
-### August 23
+* How to present - slides
 
 ### August 30  - No Class
 
