@@ -11,7 +11,8 @@ To Dos:
 * Assign everyone to a time slot
 * How to present - slides
 
-### August 30  - No Class
+### August 30
+No Class
 
 ### September 6
 
