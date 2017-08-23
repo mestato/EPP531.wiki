@@ -1,25 +1,43 @@
 Welcome to the EPP531 wiki!
 
+[Syllabus](https://github.com/mestato/EPP531/blob/master/EPP531-2017syllabusv1.pdf)
+
 ### August 23
+To Dos:
+* Change class time?
+* Review syllabus
+* Get everyone on github
+* Assign everyone to a time slot
+* How to present slides
 
 ### August 23
 
 ### August 30  - No Class
 
-September 
-* 6
-* 13
-* 20 - No Class
-* 27 - No Class
+### September 6
 
-October
-* 4
-* 11
-* 18
-* 25 
+### September 13
 
-November
-* 1
-* 8
-* 15
-* 22
+### September 20
+
+Optional additional presenter?
+
+### September 27 
+
+Optional additional presenter?
+
+### October 4
+
+### October 11
+
+### October 18
+
+### October 25 
+
+### November 1
+
+### November 8
+
+### November 15
+
+### November 22
