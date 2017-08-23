@@ -2,8 +2,9 @@ Welcome to the EPP531 wiki!
 
 ### August 23
 
-* 23
-* 30  - No Class
+### August 23
+
+### August 30  - No Class
 
 September 
 * 6
