@@ -2,6 +2,8 @@ Welcome to the EPP531 wiki!
 
 [Syllabus](https://github.com/mestato/EPP531/blob/master/EPP531-2017syllabusv1.pdf)
 
+[Students]
+
 ### August 23
 To Dos:
 * Change class time?
@@ -41,3 +43,4 @@ Optional additional presenter?
 ### November 15
 
 ### November 22
+
