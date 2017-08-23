@@ -7,6 +7,10 @@ Meg Staton
 Bonifer, Kyle S.
 Chen, Ming
 Liu, Fang
+
+* Department: Entomology and Plant Pathology
+* Research Interests: plant microbiome study including 16S and metagenomic data analysis
+
 Mason, Allison R.
 Mcdowell, Briana M.
 O'Banion, Bridget
