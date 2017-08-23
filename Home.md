@@ -1,6 +1,7 @@
 Welcome to the EPP531 wiki!
 
-August 
+### August 23
+
 * 23
 * 30  - No Class
 
