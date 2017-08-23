@@ -2,7 +2,7 @@ Welcome to the EPP531 wiki!
 
 [Syllabus](https://github.com/mestato/EPP531/blob/master/EPP531-2017syllabusv1.pdf)
 
-[text in link](http://google.com)
+[[Students]]
 
 ### August 23
 To Dos:
