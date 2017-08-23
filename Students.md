@@ -1,3 +1,9 @@
+Meg Staton
+* Department: Entomology and Plant Pathology
+* Research Interests: Hardwood trees, genomic databases, citizen science
+
+
+
 Bonifer, Kyle S.
 Chen, Ming
 Liu, Fang
