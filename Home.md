@@ -42,7 +42,7 @@ Optional additional presenter?
 * Jessica Velez
 
 ### November 8
-*Allison Mason
+* Allison Mason
 
 ### November 15
 
