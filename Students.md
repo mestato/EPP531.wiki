@@ -41,7 +41,12 @@ Tams, Robert N. (Bob)
 * Currently making a web page, which is pretty cool.
 
 Velez, Jessica M.
+
 Sarah Boggess
+* Department: Entomology and Plant Pathology
+* Position: Research Coordinator
+* Research Interests: Population Genetics, Fungal Genetics
+
 
 Chris Wyman
 * Department: Entomology & Plant Pathology 
