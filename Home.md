@@ -37,6 +37,7 @@ Optional additional presenter?
 ### October 18
 
 ### October 25 
+* Bridget O'Banion
 
 ### November 1
 * Jessica Velez
