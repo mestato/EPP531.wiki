@@ -54,3 +54,7 @@ Chris Wyman
 
 Sam Collins
 Chunlei Su
+
+Nourolah Soltani
+* Department: Entomology & Plant Pathology 
+* Research Interest: Discovery of potential novel viruses from grapevine through transcriptomic analyses
