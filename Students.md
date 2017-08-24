@@ -53,6 +53,7 @@ Chris Wyman
 * Research: Population genetics of _Erysiphe pulchra_, the causal agent of dogwood powdery mildew
 
 Sam Collins
+
 Chunlei Su
 
 Nourolah Soltani
