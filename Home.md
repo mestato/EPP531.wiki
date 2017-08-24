@@ -25,8 +25,7 @@ No Class
 Optional additional presenter?
 
 ### September 27 
-
-Optional additional presenter?
+* Nourolah Soltani
 
 ### October 4 
 * B. McDowell
