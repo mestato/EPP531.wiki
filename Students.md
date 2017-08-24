@@ -5,7 +5,9 @@ Meg Staton
 
 
 Bonifer, Kyle S.
-Chen, Ming
+Ming Chen
+* Department: Genome Science and Technology
+* Research Interests: Genomic databases, Galaxy tools and workflow development.
 
 Liu, Fang
 
