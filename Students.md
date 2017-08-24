@@ -22,6 +22,10 @@ Mason, Allison R.
 
 Mcdowell, Briana M.
 O'Banion, Bridget
+* Department: Microbiology
+* Research interests: Microbial community interactions, biogeochemical cycling, -omics to understand uncultivated organisms
+* 1st year graduate student, B.S. from Ohio State in Environmental Science
+
 Pound, Helena L.
 Schuler, Caleb G.
 
