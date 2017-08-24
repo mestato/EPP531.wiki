@@ -21,6 +21,8 @@ Mason, Allison R.
 * New to web based 'omics' tools (though I have used one or two)
 
 Mcdowell, Briana M.
+
+
 O'Banion, Bridget
 * Department: Microbiology
 * Research interests: Microbial community interactions, biogeochemical cycling, -omics to understand uncultivated organisms
