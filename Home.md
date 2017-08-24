@@ -28,7 +28,8 @@ Optional additional presenter?
 
 Optional additional presenter?
 
-### October 4
+### October 4 
+* B. McDowell
 
 ### October 11
 
