@@ -16,6 +16,10 @@ Liu, Fang
 * Research Interests: plant microbiome study including 16S and metagenomic data analysis
 
 Mason, Allison R.
+*Department: Microbiology 
+*Research interests: forensic microbiology, antibiotic resistance, and pathogenesis 
+*New to web based 'omics' tools (though I have used one or two)
+
 Mcdowell, Briana M.
 O'Banion, Bridget
 Pound, Helena L.
