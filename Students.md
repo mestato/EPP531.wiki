@@ -21,7 +21,9 @@ Mason, Allison R.
 * New to web based 'omics' tools (though I have used one or two)
 
 Mcdowell, Briana M.
-
+* Microbiology
+* Research interests: bioremediation, chlorinated solvent degradation
+* New to omics tools, but pumped to learn more. Whoot
 
 O'Banion, Bridget
 * Department: Microbiology
