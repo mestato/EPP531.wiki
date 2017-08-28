@@ -53,6 +53,7 @@ Optional additional presenter?
 * Allison Mason
 
 ### November 15
+* Caleb Schuler
 
 ### November 22
 * Ming Chen
