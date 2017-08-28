@@ -15,7 +15,7 @@ Liu, Fang
 * Department: Entomology and Plant Pathology
 * Research Interests: plant microbiome study including 16S and metagenomic data analysis
 
-** Article link **
+**Article link**
 
 [Compact graphical representation of phylogenetic data and metadata with GraPhlAn](https://peerj.com/articles/1029/)
 
