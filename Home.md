@@ -4,7 +4,7 @@ Links:
 * [Syllabus](https://github.com/mestato/EPP531/blob/master/EPP531-2017syllabusv1.pdf)
 * [[Students]]
 
-Schedule:
+## Schedule
 
 ### August 23
 To Dos:
