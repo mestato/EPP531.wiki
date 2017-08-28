@@ -15,6 +15,9 @@ Liu, Fang
 * Department: Entomology and Plant Pathology
 * Research Interests: plant microbiome study including 16S and metagenomic data analysis
 
+** Article link **
+[Compact graphical representation of phylogenetic data and metadata with GraPhlAn](https://peerj.com/articles/1029/)
+
 Mason, Allison R.
 * Department: Microbiology 
 * Research interests: forensic microbiology, antibiotic resistance, and pathogenesis 
