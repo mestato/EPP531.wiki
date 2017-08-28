@@ -35,6 +35,7 @@ Optional additional presenter?
 * Bob Tams
 
 ### October 18
+* Helena Pound
 
 ### October 25 
 * Bridget O'Banion
