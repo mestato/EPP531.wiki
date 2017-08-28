@@ -35,6 +35,11 @@ O'Banion, Bridget
 * 1st year graduate student, B.S. from Ohio State in Environmental Science
 
 Pound, Helena L.
+* Department: Microbiology
+* Education: B.S. Wildlife and Fisheries Science, U. of TN Knoxville, M.S. Marine Biology, College of Charleston
+* Research Interests: Marine/aquatic microbial ecology, virus dynamics, bioinformatics
+
+
 Schuler, Caleb G.
 
 Tams, Robert N. (Bob)
