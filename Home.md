@@ -19,6 +19,7 @@ To Dos:
 No Class
 
 ### September 6
+* Fang Liu
 
 ### September 13
 
