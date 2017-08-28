@@ -47,6 +47,11 @@
 
 ### Velez, Jessica M.
 
+* Department:  Bredesen Center for Interdisciplinary Studies
+* Research Interests:  Phylogenetic analysis of a fungal population, plant-fungal interactions in the presence of heavy metals
+* 3rd year graduate student
+* Involved with [Ask A Scientist at UTK](https://utk.campuslabs.com/engage/organization/askascientistutk), a science communication and outreach non-profit
+
 ### Sarah Boggess
 * Department: Entomology and Plant Pathology
 * Position: Research Coordinator
