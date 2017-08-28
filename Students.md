@@ -1,4 +1,4 @@
-Meg Staton
+### Meg Staton
 * Department: Entomology and Plant Pathology
 * Research Interests: Hardwood trees, genomic databases, citizen science
 
