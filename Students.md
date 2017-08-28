@@ -4,13 +4,13 @@
 
 
 
-Bonifer, Kyle S.
+### Bonifer, Kyle S.
 
-Ming Chen
+### Ming Chen
 * Department: Genome Science and Technology
 * Research Interests: Genomic databases, Galaxy tools and workflow development.
 
-Liu, Fang
+### Liu, Fang
 
 * Department: Entomology and Plant Pathology
 * Research Interests: plant microbiome study including 16S and metagenomic data analysis
@@ -19,52 +19,51 @@ Liu, Fang
 
 [Compact graphical representation of phylogenetic data and metadata with GraPhlAn](https://peerj.com/articles/1029/)
 
-Mason, Allison R.
+### Mason, Allison R.
 * Department: Microbiology 
 * Research interests: forensic microbiology, antibiotic resistance, and pathogenesis 
 * New to web based 'omics' tools (though I have used one or two)
 
-Mcdowell, Briana M.
+### Mcdowell, Briana M.
 * Microbiology
 * Research interests: bioremediation, chlorinated solvent degradation
 * New to omics tools, but pumped to learn more. Whoot
 
-O'Banion, Bridget
+### O'Banion, Bridget
 * Department: Microbiology
 * Research interests: Microbial community interactions, biogeochemical cycling, -omics to understand uncultivated organisms
 * 1st year graduate student, B.S. from Ohio State in Environmental Science
 
-Pound, Helena L.
+### Pound, Helena L.
 * Department: Microbiology
 * Education: B.S. Wildlife and Fisheries Science, U. of TN Knoxville, M.S. Marine Biology, College of Charleston
 * Research Interests: Marine/aquatic microbial ecology, virus dynamics, bioinformatics
 
+### Schuler, Caleb G.
 
-Schuler, Caleb G.
-
-Tams, Robert N. (Bob)
+### Tams, Robert N. (Bob)
 
 * Department: Microbiology
 * Research Interests: Phospholipid biosynthesis, fungal virulence research (C. albicans), gene editing techniques.
 * 5th year graduate student, got a B.S. here at UT also.
 * Currently making a web page, which is pretty cool.
 
-Velez, Jessica M.
+### Velez, Jessica M.
 
-Sarah Boggess
+### Sarah Boggess
 * Department: Entomology and Plant Pathology
 * Position: Research Coordinator
 * Research Interests: Population Genetics, Fungal Genetics
 
 
-Chris Wyman
+### Chris Wyman
 * Department: Entomology & Plant Pathology 
 * Research: Population genetics of _Erysiphe pulchra_, the causal agent of dogwood powdery mildew
 
-Sam Collins
+### Sam Collins
 
-Chunlei Su
+### Chunlei Su
 
-Nourolah Soltani
+### Nourolah Soltani
 * Department: Entomology & Plant Pathology 
 * Research Interest: Discovery of potential novel viruses from grapevine through transcriptomic analyses
