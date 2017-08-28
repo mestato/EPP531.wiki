@@ -37,6 +37,9 @@
 * Research Interests: Marine/aquatic microbial ecology, virus dynamics, bioinformatics
 
 ### Schuler, Caleb G.
+*Department: Microbiology
+*Research Interests: Microbial Ecology and astrobiology.
+*First year grad student with B.S. from the University of Cincinnati, and trying really.... really hard to understand omics tools. 
 
 ### Tams, Robert N. (Bob)
 
