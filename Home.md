@@ -23,6 +23,16 @@ No Class
 
 * Article link - [Compact graphical representation of phylogenetic data and metadata with GraPhlAn](https://peerj.com/articles/1029/)
 
+* Questions for on class discussion 
+
+1) Is the article looks straightforward to you? If not, why?
+2) In general sense, do you prefer interactive web-based software or command-driven ones, why?
+3) Have you ever used other softwares for building taxonomic tree or phylogenetic tree with metadata? How do you think this GraPhlAn compared with what you used?
+4) What do you think make a software more attractive to researchers? e.g., usefulness, detailed documentations, active support group and so on?
+5) Based on your understanding of this article, what part do you think does not make sense? What kind of improvements you will do if you were the developer of this software?
+
+
+
 
 ### September 13
 
