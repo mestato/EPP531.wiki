@@ -5,6 +5,8 @@
 
 
 ### Bonifer, Kyle S.
+Department: Microbiology
+ * Research interests: Plastic degradation pathways, long walks on the beach. Brewing beer!
 
 ### Ming Chen
 * Department: Genome Science and Technology
