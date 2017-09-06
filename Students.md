@@ -8,7 +8,7 @@
 Department: Microbiology
  * Research interests: Plastic polymer degradation by Soil Microbes, Molecular Biology, Protein Biology, Assay/Screen Development
  
-*5th year graduate student
+* 5th year graduate student
  * Have never even considered using -omics for anything I study, know virtually nothing about the tools available
 
 ### Ming Chen
