@@ -35,7 +35,7 @@ No Class
 
 
 ### September 13
-
+* Kyle Bonifer
 ### September 20
 
 Optional additional presenter?
