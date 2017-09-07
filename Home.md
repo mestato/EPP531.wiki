@@ -36,6 +36,8 @@ No Class
 
 ### September 13
 * Kyle Bonifer
+
+* https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-017-1563-6?site=bmcbioinformatics.biomedcentral.com
 ### September 20
 
 Optional additional presenter?
