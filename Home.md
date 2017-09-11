@@ -42,11 +42,11 @@ No Class
 
 1)Were you able to get the program to work? Was it user-friendly?
 
-2) Do you believe this program adequately predicts post-translational modification of proteins identified through mass spec? Why, why not?
+2)Do you believe this program adequately predicts post-translational modification of proteins identified through mass spec? Why, why not?
 
 3)Can you think of any ways in your own research or research generally where this tool could be applicable?
 
-4) What do you feel could have been included in the paper to make their argument more convincing? Do you believe this program is better than its predecessors, or did the fail to convince you? 
+4)What do you feel could have been included in the paper to make their argument more convincing? Do you believe this program is better than its predecessors, or did the fail to convince you? 
 
 
 
