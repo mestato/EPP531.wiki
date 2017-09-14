@@ -79,6 +79,7 @@ Optional additional presenter?
 
 ### November 15
 * Caleb Schuler
+* https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-386
 
 ### November 22
 * Ming Chen
