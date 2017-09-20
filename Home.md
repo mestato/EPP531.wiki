@@ -58,6 +58,8 @@ Optional additional presenter?
 ### September 27 
 * Nourolah Soltani
 
+* Article link [Development of a virus detection and discovery pipeline using next generation sequencing](http://www.sciencedirect.com/science/article/pii/S0042682214004437?via%3Dihub)
+
 ### October 4 
 * B. McDowell
 
