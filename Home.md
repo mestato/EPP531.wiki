@@ -60,6 +60,15 @@ Optional additional presenter?
 
 * Article link: [Development of a virus detection and discovery pipeline using next generation sequencing](http://www.sciencedirect.com/science/article/pii/S0042682214004437?via%3Dihub)
 
+* Questions:
+
+1- Were you successful in submission a raw sequence data to be analyzed?
+2- Did you receive any error after sequence submission? Did you get it solved?
+3- Were the obtained results as the same as your expected outcome?
+4- How do you see the efficiency of the web-based platform and its simplicity/complexity in data analyses for virus discovery purposes?
+5- According to your experience with this tool, what would be your suggestion to add to the four essential keys of a universal bioinformatics tool mentioned in the paper?
+
+
 ### October 4 
 * B. McDowell
 
