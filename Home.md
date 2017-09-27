@@ -76,6 +76,8 @@ Optional additional presenter?
 ### October 4 
 * B. McDowell
 
+article link - http://aem.asm.org/content/75/23/7537.full
+
 ### October 11
 
 * Bob Tams
