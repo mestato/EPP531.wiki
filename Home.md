@@ -84,10 +84,12 @@ article link - http://aem.asm.org/content/75/23/7537.full
   * Article Link: [oPOSSUM: identification of over-represented transcription factor binding sites in co-expressed genes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1142402/pdf/gki624.pdf)
 
 ### October 18
-* Helena Pound
+* Bridget O'Banion
 
 ### October 25 
-* Bridget O'Banion
+* Helena Pound
+I will be presenting on an app that performs DeSeq2 gene expression analysis and shows some cool graphics using the SARtools package.  The paper below describes the DeSeq2 analysis and customization.  If you want to play with the app before class, it can be found in the cyverse.org discovery environment.  The app is called "DESeq2 (multifactorial pairwise comparisons)."
+https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8
 
 ### November 1
 * Jessica Velez
