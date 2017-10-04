@@ -81,8 +81,7 @@ article link - http://aem.asm.org/content/75/23/7537.full
 ### October 11
 
 * Bob Tams
-  * Article Link: [oPOSSUM: identification of over-represented transcription factor binding sites in co-expressed genes]
-(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1142402/pdf/gki624.pdf)
+  * Article Link: [oPOSSUM: identification of over-represented transcription factor binding sites in co-expressed genes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1142402/pdf/gki624.pdf)
 
 ### October 18
 * Helena Pound
