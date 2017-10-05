@@ -96,6 +96,7 @@ article link - http://aem.asm.org/content/75/23/7537.full
 
 ### November 8
 * Allison Mason
+* Article Link- [Introducing EzBioCloud: a taxonomically united database of 16S rRNA gene sequences and whole-genome assemblies] (http://ijs.microbiologyresearch.org/content/journal/ijsem/10.1099/ijsem.0.001755)
 
 ### November 15
 * Caleb Schuler
