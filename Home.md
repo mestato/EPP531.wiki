@@ -83,6 +83,11 @@ article link - http://aem.asm.org/content/75/23/7537.full
 * Bob Tams
   * Article Link: [oPOSSUM: identification of over-represented transcription factor binding sites in co-expressed genes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1142402/pdf/gki624.pdf)
 
+  * For those of you familiar with statistical analyses, do you think that the use of both a Z-score analysis and a one-tailed fisher exact probability test is sufficient to classify a gene as “statistically over-represented” or would you suggest another method?
+  * Does the use of human and mouse orthologs make sense as a basis for the database?
+  * Are you convinced that oPOSSUM reduces the number of false positives you might find when using the JASPAR database alone?
+  * Did you have any technical issues with the program and were you able to overcome them? If so what were they and how did you get around the issue?
+
 ### October 18
 * Bridget O'Banion
 
