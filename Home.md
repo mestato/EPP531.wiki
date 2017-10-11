@@ -90,7 +90,7 @@ article link - http://aem.asm.org/content/75/23/7537.full
 
 ### October 18
 * Bridget O'Banion
-*antiSMASH https://doi.org/10.1093/nar/gkv437
+* antiSMASH https://doi.org/10.1093/nar/gkv437
 
 ### October 25 
 * Helena Pound
