@@ -90,7 +90,7 @@ article link - http://aem.asm.org/content/75/23/7537.full
 
 ### October 18
 * Bridget O'Banion
-* antiSMASH https://doi.org/10.1093/nar/gkv437
+* antiSMASH https://academic.oup.com/nar/article/39/suppl_2/W339/2507123/antiSMASH-rapid-identification-annotation-and437
 
 ### October 25 
 * Helena Pound
