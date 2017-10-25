@@ -96,6 +96,10 @@ article link - http://aem.asm.org/content/75/23/7537.full
 * Helena Pound
 * I will be presenting on an app that performs DeSeq2 gene expression analysis and shows some cool graphics using the SARtools package.  The paper below describes the DeSeq2 analysis and customization.  If you want to play with the app before class, it can be found in the cyverse.org discovery environment.  The app is called "DESeq2 (multifactorial pairwise comparisons)."
 * https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8
+* Is there any info that is not provided in the summary that you would like to see?
+* Any stats people see issues with the stats/available options?
+* Did anyone run into any errors or failed analyses?
+* Caveats associated with publication?
 
 ### November 1
 * CLASS CANCELLED 
