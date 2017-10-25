@@ -98,7 +98,7 @@ article link - http://aem.asm.org/content/75/23/7537.full
 * https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8
 
 ### November 1
-* Jessica Velez
+* CLASS CANCELLED 
 
 ### November 8
 * Allison Mason
