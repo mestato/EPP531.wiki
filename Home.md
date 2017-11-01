@@ -108,6 +108,14 @@ article link - http://aem.asm.org/content/75/23/7537.full
 * Allison Mason
 * Article Link- [Introducing EzBioCloud: a taxonomically united database of 16S rRNA gene sequences and whole-genome assemblies] (http://ijs.microbiologyresearch.org/content/journal/ijsem/10.1099/ijsem.0.001755)
 
+*Questions
+1. Were you able to get results for a sequence?
+2. Do you think this tool is better suited as a discovery device, or a source to validate hypothesis?
+3. How do you feel about the fact that the authors didn’t include the statistics behind the calculations (instead they only provided which software programs were used)?
+4. What would you change about this tool in order to make it better or more useful?
+5. Did you feel the website was easy to use? What was good or bad about the website?
+
+
 ### November 15
 * Caleb Schuler
 * https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-386
