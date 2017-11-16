@@ -123,4 +123,5 @@ article link - http://aem.asm.org/content/75/23/7537.full
 
 ### November 22
 * Ming Chen
+  + Article: [https://f1000researchdata.s3.amazonaws.com/manuscripts/9996/16888710-6725-433b-ab2a-13c04bfe6cb5_8987_-_gordon_smyth_v2.pdf?doi=10.12688/f1000research.8987.2](https://f1000researchdata.s3.amazonaws.com/manuscripts/9996/16888710-6725-433b-ab2a-13c04bfe6cb5_8987_-_gordon_smyth_v2.pdf?doi=10.12688/f1000research.8987.2)
 
