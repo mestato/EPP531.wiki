@@ -126,4 +126,15 @@ article link - http://aem.asm.org/content/75/23/7537.full
   + Article: [https://f1000researchdata.s3.amazonaws.com/manuscripts/9996/16888710-6725-433b-ab2a-13c04bfe6cb5_8987_-_gordon_smyth_v2.pdf?doi=10.12688/f1000research.8987.2](https://f1000researchdata.s3.amazonaws.com/manuscripts/9996/16888710-6725-433b-ab2a-13c04bfe6cb5_8987_-_gordon_smyth_v2.pdf?doi=10.12688/f1000research.8987.2)
   + [Presentation material (with code)](https://mingchen0919.github.io/EPP531/EPP531-1122-MingChen.html)
   + Questions for discussion are in the presentation material.
+    * Why do we combine the Cell Type and Status to create group?
+    * What problem could have if the filtering is based on raw counts?
+    * what are those diagnoal lines in the MD plots?
+    * Usually, the predictors in the linear model in differential expression analysis are categorical variables (e.g., the group variable). Have you encountered situations in your research that the predictors are continous variables?
+    * Are the DE genes identified based on P values or the FDR values in the res? If we use P values to filter DE genes, which DE genes are more likely to be false positives?
+    * Are all statistically significant DE genes biologically meaningful to us?
+    * What does a significant PValue or FDR value in the table above mean? Does it mean all three groups are significantly different from each other?
+    * See the MD plot below, why are there no “down-regulated” genes?
+    * Can you think of other use cases of FRY or Camera analysis?
+    * What other downstream analysis can you do after you get a list of DE genes?
+    * What RNA-Seq analysis pipeline do you use for your RNA-Seq data? Do you prefer running the whole workflow in the R environment? Why or why not?   
 
